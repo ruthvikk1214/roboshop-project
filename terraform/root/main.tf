@@ -9,8 +9,8 @@ module "vpc" {
   private_subnet_cidrs = var.private_subnet_cidrs
 
   common_tags = merge(var.common_tags, {
-  Project     = var.project_name
-  Environment = var.environment
-  Terraform   = "true"
-})
+    Project     = var.project_name
+    Environment = var.environment
+    Terraform   = "true"
+  })
 }
